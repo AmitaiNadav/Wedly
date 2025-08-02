@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gil's and Nadav's Wedding</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: url('/mnt/data/8f7ab042-2195-4760-a402-c1179f18172e.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    .overlay {
+      background-color: rgba(255, 255, 255, 0.85);
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #4b2e2e;
+      margin-bottom: 1em;
+      font-weight: bold;
+    }
+
+    .btn {
+      background-color: #fff;
+      border: 2px solid #d4afcd;
+      color: #4b2e2e;
+      padding: 15px 40px;
+      font-size: 1.2em;
+      margin: 10px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #f9e6f0;
+      border-color: #c38cb8;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>Gil's and Nadav's Wedding</h1>
+    <label for="file-upload" class="btn">Upload</label>
+    <input id="file-upload" type="file" accept="image/*" multiple />
+    <a href="gallery.html" class="btn">Gallery</a>
+  </div>
+</body>
+</html>
